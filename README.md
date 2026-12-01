@@ -30,6 +30,11 @@ sudo apt install ./dist/asusctl_*.deb
 ```bash
 systemctl status asusd
 ```
+## Start asusd
+
+```bash
+systemctl start asusd
+```
 
 ## Uninstall
 
